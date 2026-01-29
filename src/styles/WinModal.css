@@ -1,0 +1,121 @@
+.win-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.win-modal-content {
+    background-color: var(--color-game-bg);
+    border-radius: 1rem;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    animation: scaleIn 0.3s ease-out;
+    max-width: 90%;
+    width: 400px;
+}
+
+@keyframes scaleIn {
+    from {
+        transform: scale(0.9);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.win-modal-heading {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--color-cell-on);
+    margin: 0 0 0.5rem 0;
+    text-shadow: 0 0 20px rgba(250, 204, 21, 0.5);
+}
+
+.win-modal-message {
+    font-size: 1rem;
+    color: var(--color-text-secondary);
+    margin: 0 0 0.5rem 0;
+}
+
+.win-modal-stats {
+    font-size: 0.875rem;
+    color: var(--color-text-secondary);
+    margin: 0 0 1.5rem 0;
+}
+
+.win-modal-stats-value {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: var(--color-cell-on);
+}
+
+.win-modal-button {
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    font-weight: bold;
+    color: var(--color-game-bg);
+    background-color: var(--color-cell-on);
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.win-modal-button:hover {
+    filter: brightness(1.1);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(250, 204, 21, 0.4);
+}
+
+.win-modal-button:active {
+    transform: translateY(0);
+}
+
+@media (max-width: 480px) {
+    .win-modal-content {
+        padding: 1.5rem;
+    }
+
+    .win-modal-heading {
+        font-size: 1.5rem;
+    }
+
+    .win-modal-message {
+        font-size: 0.875rem;
+    }
+
+    .win-modal-stats {
+        font-size: 0.8125rem;
+    }
+
+    .win-modal-stats-value {
+        font-size: 1.125rem;
+    }
+
+    .win-modal-button {
+        font-size: 0.875rem;
+        padding: 0.625rem 1.25rem;
+    }
+}

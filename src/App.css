@@ -1,0 +1,42 @@
+body {
+    margin: 0;
+}
+
+:root {
+    /* Color scheme */
+    --color-cell-on: #FFD700;
+    --color-cell-on-rgb: 250, 204, 21;
+    /* Gold */
+
+    --color-cell-off: #2C3E50;
+    /* Dark blue-gray */
+    --color-cell-border: #34495E;
+    /* Slightly lighter border */
+    --color-board-bg: #1A252F;
+    /* Dark board background */
+    --color-game-bg: #0F1419;
+    /* Very dark game background */
+    --color-text: #FFFFFF;
+    /* White text */
+
+    /* Spacing */
+    --gap-size: 8px;
+}
+
+@media (max-width: 480px) {
+    :root {
+        --gap-size: 4px;
+    }
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: var(--color-game-bg);
+    color: var(--color-text);
+}

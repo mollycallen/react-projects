@@ -1,0 +1,166 @@
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+    }
+
+    to {
+        transform: translateX(0);
+    }
+}
+
+.slider__overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 200;
+    animation: fadeIn 0.3s ease;
+}
+
+.slider {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 320px;
+    background-color: var(--color-board-bg);
+    box-shadow: -4px 0 20px rgba(0, 0, 0, 0.3);
+    animation: slideIn 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.slider__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.5rem;
+    border-bottom: 1px solid var(--color-cell-border);
+}
+
+.slider__title {
+    color: var(--color-text);
+    font-size: 1.25rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+.slider__close-button {
+    background: none;
+    border: none;
+    color: var(--color-text);
+    cursor: pointer;
+    padding: 0.25rem;
+    border-radius: 0.25rem;
+    transition: background-color 0.2s ease;
+}
+
+.slider__close-button:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.slider__content {
+    flex: 1;
+    padding: 1.5rem;
+    overflow-y: auto;
+}
+
+/* Shared section styles */
+.slider__section {
+    margin-bottom: 2rem;
+}
+
+.slider__section:last-child {
+    margin-bottom: 0;
+}
+
+.slider__section-title {
+    color: var(--color-text);
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 0 0 1rem 0;
+}
+
+/* Info slider specific */
+.slider__section-title--accent {
+    color: var(--color-cell-on);
+    font-size: 1.125rem;
+    margin-bottom: 0.75rem;
+}
+
+.slider__text {
+    color: var(--color-text);
+    font-size: 0.875rem;
+    line-height: 1.6;
+    margin: 0 0 0.75rem 0;
+}
+
+.slider__text:last-child {
+    margin-bottom: 0;
+}
+
+.slider__list {
+    color: var(--color-text);
+    font-size: 0.875rem;
+    line-height: 1.6;
+    margin: 0;
+    padding-left: 1.5rem;
+    list-style-type: disc;
+}
+
+.slider__list li {
+    margin-bottom: 0.5rem;
+}
+
+.slider__list li:last-child {
+    margin-bottom: 0;
+}
+
+/* Settings slider specific */
+.slider__button-group {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.slider__button-group--vertical {
+    flex-direction: column;
+}
+
+.slider__button {
+    padding: 0.75rem 1rem;
+    background-color: var(--color-cell-off);
+    color: var(--color-text);
+    border: 2px solid transparent;
+    border-radius: 0.375rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.slider__button:hover {
+    background-color: var(--color-cell-border);
+}
+
+.slider__button--active {
+    background-color: var(--color-cell-on);
+    color: #000000;
+    font-weight: bold;
+}
+
+.slider__button--active:hover {
+    background-color: var(--color-cell-on);
+}
